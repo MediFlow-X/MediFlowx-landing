@@ -109,6 +109,46 @@
   </div>
 </header>
 
+<!-- ===== WIDEO ===== -->
+<section id="wideo" class="py-16 md:py-20 bg-slate-50 scroll-mt-16">
+  <div class="container mx-auto px-6">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+        <span>Zobacz</span>
+        <img src="./img/Logo.svg" alt="MediFlow X" class="h-9 md:h-11 w-auto">
+        <span>w akcji</span>
+      </h2>
+      <p class="text-lg text-gray-600">Minuta, która pokazuje, jak wygląda transport medyczny bez papieru i telefonów.</p>
+    </div>
+    <div class="max-w-5xl mx-auto relative rounded-2xl overflow-hidden shadow-2xl shadow-slate-900/20 bg-slate-900 aspect-video">
+      <video id="promo-video" class="w-full h-full" preload="none" playsinline controls>
+        <source src="./video/mediflow-promo.mp4" type="video/mp4">
+        Twoja przeglądarka nie obsługuje odtwarzania wideo.
+        <a href="./video/mediflow-promo.mp4">Pobierz film</a>.
+      </video>
+      <button id="promo-cover" type="button" aria-label="Odtwórz film o MediFlow X"
+        class="hero-gradient absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-5 text-white group">
+        <span class="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/15 border border-white/30 backdrop-blur-sm flex items-center justify-center transition group-hover:scale-110 group-hover:bg-white/25">
+          <svg class="w-9 h-9 md:w-10 md:h-10 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5.14v13.72a1 1 0 001.52.85l11.2-6.86a1 1 0 000-1.7L9.52 4.29A1 1 0 008 5.14z"/></svg>
+        </span>
+        <span class="text-lg md:text-xl font-semibold">Odtwórz film</span>
+        <span class="text-sm text-blue-200">ok. 1 min</span>
+      </button>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    const video = document.getElementById('promo-video');
+    const cover = document.getElementById('promo-cover');
+    cover.addEventListener('click', () => {
+      cover.classList.add('hidden');
+      video.play().catch(() => {});
+      video.focus();
+    });
+  })();
+</script>
+
 <!-- ===== PROBLEM ===== -->
 <section class="py-16 md:py-20 bg-white">
   <div class="container mx-auto px-6">
